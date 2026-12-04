@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e463-discovery-ledger-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e463-discovery-ledger-2026-11-28/",
+   "decision_id": "fd_e35723bb0df04a208ec35cbb",
+   "ip_flagged": 0,
+   "merkle_root": "a01d0377148b4d46de24a97c793a74bde5e68f852dd63bd6b950c31ba3a5e96b",
+   "seal_label": "OMEGA-000000788",
+   "seal_number": 788,
+   "sealed_at": "2026-11-28T15:25:56Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_dpl_offline.py: exit 0 \u00b7 DPL auditor: PASS (0 failures)"
+  }
+ }
+}
